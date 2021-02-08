@@ -1,3 +1,3 @@
 - init() : initial size and cursor of circular
-- add() : add element of circular
-- remove() : remove element of circular
+- add() : add element to circular
+- remove() : remove element from circular
